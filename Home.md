@@ -2,8 +2,9 @@ Welcome to the Openambit wiki!
 In this pages we try to keep all the latest information about the Openambit project
 
 ##Openambit releases documentation
-**Current version:** [[Openambit]] 0.2
-**Development version:** [code]
+**Current version:** [[Openambit 0.2|Openambit#wiki-openambit-02]]
+
+**Development version:** [[Openambit master|Openambit#wiki-openambit-development-version]]
 
 ##Supported Devices
 For now the Ambit 2 is main development device, but Ambit 2S and Ambit(1) should also work.
