@@ -2,7 +2,7 @@ Welcome to the Openambit wiki!
 In this pages we try to keep all the latest information about the Openambit project
 
 ##Openambit releases documentation
-**Current version:** [Openambit] 0.2
+**Current version:**  0.2
 **Development version:** [code]
 
 ##Supported Devices
