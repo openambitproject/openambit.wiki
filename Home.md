@@ -1,8 +1,8 @@
-Welcome to the openambit wiki!
-In this pages we try to keep all the latest information about the openambit project
+Welcome to the Openambit wiki!
+In this pages we try to keep all the latest information about the Openambit project
 
 ##Openambit releases documentation
-**Current version:** [openambit] 0.2
+**Current version:** [Openambit] 0.2
 **Development version:** [code]
 
 ##Supported Devices
@@ -10,4 +10,4 @@ For now the Ambit 2 is main development device, but Ambit 2S and Ambit(1) should
 
 ##Developer material
 ###Ambit protocol dissection / reverse engineering
-The first target of the openambit project is to dissect the protocol used between the Ambit clocks and a PC. Read more about the protocol dissection at: [Ambit protocol dissection - reverse engineering]
+The first target of the Openambit project is to dissect the protocol used between the Ambit clocks and a PC. Read more about the protocol dissection at: [Ambit protocol dissection - reverse engineering]
