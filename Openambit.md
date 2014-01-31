@@ -1,4 +1,3 @@
-#Openambit
 ##Openambit 0.1
 This is the first code "release" of the Openambit project. It contains a "driver" library and a bare GUI-application. The only goal with this release is to generate XML-files that can be compared to the XML-files Suunto's Moveslink produce.
 
