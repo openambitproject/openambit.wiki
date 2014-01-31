@@ -41,7 +41,7 @@ Go ahead, do your diffs, and when you find differences please add a new ticket t
 * Openambit's internal storage XML (from ~/.openambit/)
 
 ##Openambit Development version
-starting from mbernasocchi/openambit@837deaae435645b7ff76447c46c218035c1b5b83 in the misc folder you can find a udev rules file that allows fixing the The 'Failed to open device' error.
+starting from 837deaae435645b7ff76447c46c218035c1b5b83 (and thus in 0.2) in the misc folder you can find a udev rules file that allows fixing the The 'Failed to open device' error.
 This is a permission issue as by default USB HID-devices get pretty restrictive permissions (at least in*buntu). 
 To use the udev file simply do (on tested on ubuntu 13.10):
 
