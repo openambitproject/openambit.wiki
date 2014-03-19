@@ -4,6 +4,11 @@ In this pages we try to keep all the latest information about the Openambit proj
 ##Openambit releases documentation
 **Current version:** [[Openambit 0.2|Openambit#wiki-openambit-02]]
 
+For *buntu users:
+sudo apt-add-repository ppa:openambit/ppa
+sudo apt-get update
+sudo apt-get install openambit
+
 **Development version:** [[Openambit master|Openambit#wiki-openambit-development-version]]
 
 ##Supported Devices
