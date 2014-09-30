@@ -5,4 +5,10 @@ Has been tested to work with Openambit 0.2 or later.
 At the moment this is the target device, it should work "out of the box".
 
 ##Ambit 2s
-no information available, please contact us if you have an Ambit 2s working.
+Has been tested to work with Openambit 0.2 or later.
+
+##Ambit 2 R
+Has been tested to work with Openambit 0.3 or later.
+
+##Ambit 3
+Work in progress. Support targeted for Openambit 0.4.
