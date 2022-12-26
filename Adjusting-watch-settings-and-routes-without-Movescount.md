@@ -92,6 +92,8 @@ The second file contains the actual points of the track:
 }
 ```
 
+You can use the tool from https://github.com/centic9/gpx2route to convert existing GPX files.
+
 In addition you need the main `settings.json` which you can retrieve with the command listed in the previous section.
 
 There you need to list all the routes that you would like to upload in `RouteURIs`:
