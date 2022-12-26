@@ -104,7 +104,7 @@ In order to upload a GPX route to your watch you need to convert the GPX file wi
 
 Finally you can use `openambit-routes` as follows to upload all listed routes to your watch
 
-`openambit-routes <directory with settings-files>
+`openambit-routes <directory with settings-files>`
 
 # Development information
 
